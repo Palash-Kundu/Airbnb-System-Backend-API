@@ -11,7 +11,7 @@ import org.springframework.web.bind.annotation.RestController;
 public class HealthCheckController {
     @GetMapping
     public ResponseEntity<ApiResponse<?>> checkHealth(){
-        return ResponseEntity.ok(new ApiResponse<>("Ok"));
+        return ResponseEntity.ok(new ApiResponse<>("Unlock seamless stays with the Airbnb Backend API — where smart bookings meet secure connections!"));
     }
 
 }
