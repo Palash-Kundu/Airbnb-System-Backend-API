@@ -1,10 +1,10 @@
 package com.ABL.AirBnb.Exceptions;
 
-import lombok.AllArgsConstructor;
-import lombok.Builder;
-import lombok.Data;
+import lombok.*;
 import org.springframework.http.HttpStatus;
-@Data
+
+@Getter
+@Setter
 @Builder
 @AllArgsConstructor
 public class ConflictingDataException extends RuntimeException{

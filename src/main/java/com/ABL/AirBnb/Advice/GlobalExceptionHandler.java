@@ -6,11 +6,12 @@ import com.ABL.AirBnb.Utility.ApiResponse;
 import io.jsonwebtoken.JwtException;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
+import org.springframework.security.access.AccessDeniedException;
 import org.springframework.security.core.AuthenticationException;
 import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
+import lombok.*;
 
-import java.nio.file.AccessDeniedException;
 
 @RestControllerAdvice
 public class GlobalExceptionHandler {
@@ -19,7 +20,7 @@ public class GlobalExceptionHandler {
         ApiError error = ApiError.builder().status(exception.getStatus())
                                                 .message(exception.getMessage())
                                                 .build();
-        return new ResponseEntity<>(new ApiResponse(error),exception.getStatus());
+        return new ResponseEntity<>(new ApiResponse<>(error),exception.getStatus());
 
     }
     @ExceptionHandler(ConflictingDataException.class)

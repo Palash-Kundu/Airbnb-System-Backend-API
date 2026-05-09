@@ -38,6 +38,7 @@ public class WebSecurityConfig {
                         .requestMatchers("/hotels/booking/**").authenticated()
                         .requestMatchers("/hotelAdmin/**").hasRole(Role.ADMIN.name())
                         .requestMatchers("/auth/**").permitAll()
+                        .requestMatchers("/applicationHealth").permitAll()  //for EB health check
                         .anyRequest().permitAll())
                 .exceptionHandling(ex -> ex
                 .accessDeniedHandler((request, response, accessDeniedException) -> {

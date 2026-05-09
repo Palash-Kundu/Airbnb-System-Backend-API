@@ -5,6 +5,7 @@ import com.ABL.AirBnb.DTO.BookingRequestDto;
 import com.ABL.AirBnb.DTO.GuestDto;
 import com.ABL.AirBnb.DTO.HotelBookingReportDto;
 import com.ABL.AirBnb.Entity.*;
+import com.ABL.AirBnb.Entity.Booking;
 import com.ABL.AirBnb.Entity.Auth.User;
 import com.ABL.AirBnb.Entity.Enums.BookingStatus;
 import com.ABL.AirBnb.Exceptions.ResourceNotFoundException;

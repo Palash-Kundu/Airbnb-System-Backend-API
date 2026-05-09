@@ -1,12 +1,11 @@
 package com.ABL.AirBnb.Exceptions;
 
 import com.ABL.AirBnb.Utility.ApiError;
-import lombok.AllArgsConstructor;
-import lombok.Builder;
-import lombok.Data;
+import lombok.*;
 import org.springframework.http.HttpStatus;
 
-@Data
+@Getter
+@Setter
 @Builder
 @AllArgsConstructor
 public class StateMismatchException extends RuntimeException{
